@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard de Indicadores</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Chart.js CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <h1>📊 Dashboard de Indicadores</h1>
+  <p>Proyecto Frontend - Dashboard con APIs</p>
+</header>
+
+<section class="cards">
+  <div class="card">Usuarios: <span id="users">0</span></div>
+  <div class="card">Países: <span id="countries">0</span></div>
+  <div class="card">Regiones: <span id="regions">0</span></div>
+</section>
+
+<section class="chart-section">
+  <h2>Países por Región</h2>
+  <canvas id="regionsChart"></canvas>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
